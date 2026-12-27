@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujjwal Gupta — Machine Learning &amp; MLOps</title>
+  <meta name="description" content="Ujjwal Gupta is a Computer Science undergraduate at Chandigarh University building machine learning systems that ship — from data preprocessing and model evaluation to FastAPI services and React frontends." />
+  <meta name="author" content="Ujjwal Gupta" />
+  <link rel="canonical" href="https://ujjw1l.github.io/PortfolioSite/" />
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ujjwal Gupta — Machine Learning &amp; MLOps" />
+  <meta property="og:description" content="CS undergraduate building ML systems that ship: ReturnSense (200,000 orders, FastAPI + React), fake news detection at 93.29% SVM accuracy, and a published patent application." />
+  <meta property="og:url" content="https://ujjw1l.github.io/PortfolioSite/" />
+  <meta property="og:image" content="https://ujjw1l.github.io/PortfolioSite/pic.jpg" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="favicon.png" type="image/png" sizes="128x128" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ujjwal Gupta",
+    "url": "https://ujjw1l.github.io/PortfolioSite/",
+    "image": "https://ujjw1l.github.io/PortfolioSite/pic.jpg",
+    "email": "mailto:ujj2110bwn@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Chandigarh", "addressRegion": "Punjab", "addressCountry": "IN" },
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Chandigarh University" },
+    "knowsAbout": ["Machine Learning", "MLOps", "Python", "Scikit-learn", "FastAPI", "Data Preprocessing", "Model Deployment"],
+    "sameAs": [
+      "https://github.com/ujjw1l",
+      "https://www.linkedin.com/in/ujjwalgupta20"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="top"></div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Ujjwal Gupta — back to top">
+        <img src="pic.jpg" alt="" class="brand-pic" width="44" height="44" />
+        <span>Ujjwal Gupta</span>
+      </a>
+
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span class="menu-bar"></span><span class="menu-bar"></span><span class="menu-bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#patent">Patent</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero container" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow">Chandigarh, Punjab · B.E. Computer Science, Class of 2028</p>
+        <h1 id="hero-heading">Hi, I&rsquo;m <span class="highlight">Ujjwal Gupta</span>.<br />I build ML systems that ship.</h1>
+        <p class="subtitle">Machine Learning &amp; MLOps — from raw data to a deployed API.</p>
+        <p class="description">
+          Computer Science undergraduate at
+          <a class="link" href="https://www.cuchd.in/" target="_blank" rel="noopener noreferrer">Chandigarh University</a>
+          focused on the full life of a model: cleaning and engineering the data, evaluating honestly against a
+          baseline, then serving predictions through FastAPI to a real frontend. I care about understanding
+          <em>why</em> a model works — not just getting a number out of it.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">View my work</a>
+          <a href="Ujjwal_Gupta_resume.pdf" download class="btn secondary-btn">Download resume</a>
+        </div>
+        <ul class="hero-socials" aria-label="Profiles">
+          <li><a href="https://github.com/ujjw1l" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ujjwalgupta20" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="mailto:ujj2110bwn@gmail.com">ujj2110bwn@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="hero-photo">
+        <img src="pic.jpg" alt="Portrait of Ujjwal Gupta" width="568" height="567" fetchpriority="high" />
+        <span class="photo-chip chip-top">Python · Scikit-learn · FastAPI</span>
+        <span class="photo-chip chip-bottom">Patent application published, 2025</span>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats container" aria-label="Highlights">
+      <div class="stat">
+        <strong>200,000</strong>
+        <span>orders modelled in ReturnSense</span>
+      </div>
+      <div class="stat">
+        <strong>93.29%</strong>
+        <span>SVM accuracy, fake news detection</span>
+      </div>
+      <div class="stat">
+        <strong>1</strong>
+        <span>published patent application (co-inventor)</span>
+      </div>
+      <div class="stat">
+        <strong>2028</strong>
+        <span>graduation &amp; main GATE CSE attempt</span>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section container" aria-labelledby="about-heading">
+      <p class="section-eyebrow">About</p>
+      <h2 id="about-heading" class="section-title">Depth over shortcuts</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I&rsquo;m working toward becoming an <strong>AI/ML Engineer</strong> who combines machine learning with
+            software engineering — MLOps, model deployment, backend APIs and the infrastructure that turns a
+            notebook experiment into a reliable product. Training the model is only the middle of the job.
+          </p>
+          <p>
+            My way of learning is structured: prerequisites first, fundamentals before frameworks, and mechanisms
+            before memorised solutions. On a new problem I start with the brute-force version, understand exactly
+            where it hurts, and then optimise. I&rsquo;d rather build durable CS fundamentals than chase whatever
+            tool is popular this month.
+          </p>
+          <p>
+            Longer term, I&rsquo;m preparing for <strong>GATE CSE 2028</strong> (sitting 2027 as a rehearsal to learn
+            the exam&rsquo;s pattern and environment) with an M.Tech in Computer Science at IISc or a top IIT as the
+            goal — and, further out, working in Japan&rsquo;s technology industry. I&rsquo;m gradually learning
+            Japanese toward professional proficiency.
+          </p>
+        </div>
+        <aside class="now-card" aria-label="What I am doing now">
+          <h3>Right now</h3>
+          <ul>
+            <li><span>Studying</span> Deep Learning, on top of a classical-ML foundation</li>
+            <li><span>Preparing</span> GATE CSE — 2027 as rehearsal, 2028 as the main attempt</li>
+            <li><span>Building</span> ML services with FastAPI, React and Docker</li>
+            <li><span>Learning</span> Japanese, a little every week</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section container" aria-labelledby="projects-heading">
+      <p class="section-eyebrow">Projects</p>
+      <h2 id="projects-heading" class="section-title">Selected work</h2>
+
+      <!-- Featured -->
+      <article class="project-card featured">
+        <div class="project-head">
+          <div>
+            <p class="project-tag">Featured · Team project, MLOps-1</p>
+            <h3>E-Commerce Customer Return Prediction — <span class="highlight">ReturnSense</span></h3>
+          </div>
+          <span class="project-date">Oct 2026</span>
+        </div>
+        <p class="tech-stack">Python · Scikit-learn · Pandas · FastAPI · React</p>
+        <p>
+          A return-prediction system trained on <strong>200,000 orders (13 features)</strong> and served end to end:
+          predictions with probabilities come from a FastAPI backend to a React frontend called ReturnSense.
+          My responsibilities were preprocessing, feature engineering, and model development and comparison.
+        </p>
+        <ul class="project-points">
+          <li>Cleaned the data and dropped leakage columns before training, so the score reflects signal the model can actually use at prediction time.</li>
+          <li>Compared label vs. one-hot encoding and fitted the scaler on training data only — no test-set leakage.</li>
+          <li>Best model (one-hot Logistic Regression) reached <strong>56.47% test accuracy vs. a 52.54% majority baseline</strong>; a 100-tree Random Forest was trained for comparison. Reporting the baseline matters more than inflating the number.</li>
+          <li>Packaged models, scaler and category metadata into a single artifact, served via <code>/predict</code> and <code>/categories</code> endpoints.</li>
+        </ul>
+        <ol class="pipeline" aria-label="ReturnSense pipeline">
+          <li>200k orders</li><li>Cleaning &amp; features</li><li>Model comparison</li><li>Single artifact</li><li>FastAPI</li><li>React UI</li>
+        </ol>
+      </article>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Fake News Detection</h3>
+            <span class="project-date">Aug 2026</span>
+          </div>
+          <p class="tech-stack">Python · Scikit-learn · TF-IDF · Naive Bayes · SVM · Random Forest</p>
+          <p>
+            A TF-IDF text classifier that separates fake from genuine news. I compared Naive Bayes, SVM and
+            Random Forest on the same features; SVM performed best at
+            <strong>93.29% accuracy on article-based input</strong> and 93.05% on combined input — a clean
+            illustration of how much the input representation, not just the algorithm, drives the result.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>OS Market Share Visualization</h3>
+            <span class="project-date">Aug 2025</span>
+          </div>
+          <p class="tech-stack">Python · Pandas · Matplotlib · bar_chart_race</p>
+          <p>
+            Processed operating-system market-share data from <strong>2009–2025</strong> with Pandas and turned it
+            into animated bar-chart races showing how Android, iOS, Windows and others rose and fell over
+            sixteen years.
+          </p>
+          <p class="card-link">
+            <a class="btn small-btn" href="https://github.com/ujjw1l/OS_MarketShare" target="_blank" rel="noopener noreferrer">View code on GitHub</a>
+          </p>
+        </article>
+      </div>
+
+      <p class="more-work">
+        Smaller experiments — including a containerised ML app built with Docker — live on
+        <a class="link" href="https://github.com/ujjw1l" target="_blank" rel="noopener noreferrer">my GitHub</a>.
+      </p>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section container" aria-labelledby="skills-heading">
+      <p class="section-eyebrow">Skills</p>
+      <h2 id="skills-heading" class="section-title">What I work with</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <ul class="skill-tags">
+            <li>Python</li><li>C++</li><li>Java</li><li>C</li><li>HTML5</li><li>CSS</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>ML &amp; Data Science</h3>
+          <ul class="skill-tags">
+            <li>Machine Learning</li><li>Deep Learning (in progress)</li><li>NLP</li>
+            <li>Data Preprocessing</li><li>Feature Extraction</li>
+            <li>Model Training &amp; Evaluation</li><li>NumPy</li><li>Pandas</li>
+            <li>Matplotlib</li><li>Scikit-learn</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>Serving &amp; Tools</h3>
+          <ul class="skill-tags">
+            <li>FastAPI</li><li>React</li><li>Docker</li><li>Git</li><li>GitHub</li>
+            <li>Jupyter Notebook</li><li>Google Colab</li><li>VS Code</li>
+          </ul>
+        </div>
+        <div class="skill-category">
+          <h3>Concepts</h3>
+          <ul class="skill-tags">
+            <li>Data Structures &amp; Algorithms</li><li>REST APIs</li><li>MLOps</li>
+            <li>Model Deployment</li><li>Model Monitoring</li><li>ML Pipelines</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PATENT ============ -->
+    <section id="patent" class="section container" aria-labelledby="patent-heading">
+      <p class="section-eyebrow">Achievement</p>
+      <h2 id="patent-heading" class="section-title">Published patent application</h2>
+      <article class="project-card patent-card">
+        <h3>Smart Refrigerator Food Management and Expiry Tracking With Alert System</h3>
+        <p class="patent-meta">
+          <span>Application No. 202511063809 A</span>
+          <span>Published 18/07/2025</span>
+          <span>Co-inventor · Applicant: Chandigarh University</span>
+        </p>
+        <p class="tech-stack">ESP32 · Piezoelectric load cells + HX711 · RTC · OCR camera · Firebase · OLED</p>
+        <div class="patent-grid">
+          <div>
+            <h4>The problem</h4>
+            <p>
+              Food gets wasted because perishables are forgotten or expire unnoticed, and manual expiry tracking
+              is unreliable. Existing smart refrigerators solve this only at a high price, and they can&rsquo;t be
+              retrofitted into an ordinary fridge.
+            </p>
+          </div>
+          <div>
+            <h4>The system</h4>
+            <p>
+              An IoT setup that tracks inventory and expiry automatically: load cells weigh items, an OCR camera
+              reads printed expiry dates (with a touch display for manual entry), and Firebase syncs everything
+              to a mobile app that pushes alerts for expiring, expired and low-stock items.
+            </p>
+          </div>
+        </div>
+        <p class="patent-note">Status: application published — not yet granted.</p>
+      </article>
+    </section>
+
+    <!-- ============ EDUCATION & CERTIFICATIONS ============ -->
+    <section id="certifications" class="section container" aria-labelledby="cert-heading">
+      <p class="section-eyebrow">Education &amp; Certifications</p>
+      <h2 id="cert-heading" class="section-title">Credentials</h2>
+
+      <article class="education-card">
+        <div>
+          <h3>Bachelor of Engineering in Computer Science</h3>
+          <p>Chandigarh University, Punjab</p>
+        </div>
+        <span class="project-date">Expected Aug 2028</span>
+      </article>
+
+      <div class="cert-grid">
+        <article class="cert-card">
+          <h3>Introduction to Machine Learning</h3>
+          <p>NPTEL Online Certification</p>
+        </article>
+        <article class="cert-card">
+          <h3>Programming in Python: A Hands-on Introduction</h3>
+          <p>Codio via Coursera</p>
+          <a class="link-btn" href="https://www.coursera.org/account/accomplishments/specialization/748BV82W3ZXP" target="_blank" rel="noopener noreferrer">View credential</a>
+        </article>
+        <article class="cert-card">
+          <h3>Python Basics: Selection and Iteration</h3>
+          <p>Codio via Coursera</p>
+          <a class="link-btn" href="https://www.coursera.org/account/accomplishments/verify/QAE3B2Y9HFVU" target="_blank" rel="noopener noreferrer">View credential</a>
+        </article>
+        <article class="cert-card">
+          <h3>Python Object Basics: Functions, Recursion, and Objects</h3>
+          <p>Codio via Coursera</p>
+          <a class="link-btn" href="https://www.coursera.org/account/accomplishments/verify/4IQGDCVOBYQO" target="_blank" rel="noopener noreferrer">View credential</a>
+        </article>
+        <article class="cert-card">
+          <h3>Introduction to HTML, CSS, &amp; JavaScript</h3>
+          <p>IBM via Coursera (Credly)</p>
+          <a class="link-btn" href="https://www.credly.com/badges/722417e9-4944-4df8-9a88-1418e72d9147/linked_in_profile" target="_blank" rel="noopener noreferrer">View credential</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ BEYOND CODE ============ -->
+    <section class="section container" aria-labelledby="beyond-heading">
+      <p class="section-eyebrow">Beyond code</p>
+      <h2 id="beyond-heading" class="section-title">What else I&rsquo;m into</h2>
+      <ul class="interest-tags">
+        <li>Reading</li>
+        <li>Competitive puzzle solving</li>
+        <li>Space science &amp; astrophysics</li>
+        <li>Quantum mechanics &amp; black holes</li>
+        <li>Existentialism &amp; philosophy</li>
+        <li>DSA &amp; algorithm logic</li>
+        <li>Computer graphics / Blender</li>
+        <li>Fitness &amp; strength training</li>
+        <li>Languages &amp; cultures</li>
+        <li>Travelling</li>
+      </ul>
+      <p class="beyond-note">
+        The common thread is curiosity about how things work — whether it&rsquo;s a model, an algorithm, or the
+        structure of the universe.
+      </p>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section id="resume" class="section container" aria-labelledby="resume-heading">
+      <p class="section-eyebrow">Resume</p>
+      <h2 id="resume-heading" class="section-title">One page, everything that matters</h2>
+      <div class="resume-layout">
+        <a class="resume-preview-link" href="Ujjwal_Gupta_resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open Ujjwal Gupta's resume PDF in a new tab">
+          <img src="resume-preview.png" alt="Preview of Ujjwal Gupta's one-page resume" class="resume-preview" width="763" height="989" loading="lazy" />
+        </a>
+        <div class="resume-copy">
+          <p>
+            Projects, patent, certifications and skills — the same story as this page, compressed to a single
+            ATS-friendly page.
+          </p>
+          <div class="hero-buttons resume-buttons">
+            <a href="Ujjwal_Gupta_resume.pdf" download class="btn primary-btn">Download PDF</a>
+            <a href="Ujjwal_Gupta_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary-btn">Open in browser</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section container" aria-labelledby="contact-heading">
+      <p class="section-eyebrow">Contact</p>
+      <h2 id="contact-heading" class="section-title">Let&rsquo;s talk</h2>
+      <p class="contact-intro">
+        Internships, collaborations, or a good conversation about ML systems and fundamentals — my inbox is open.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Direct</h3>
+          <p class="contact-email">
+            <a class="link" href="mailto:ujj2110bwn@gmail.com">ujj2110bwn@gmail.com</a>
+            <button type="button" class="copy-btn" id="copy-email" data-email="ujj2110bwn@gmail.com">Copy</button>
+          </p>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          <ul class="contact-links">
+            <li><a href="https://github.com/ujjw1l" target="_blank" rel="noopener noreferrer">GitHub — github.com/ujjw1l</a></li>
+            <li><a href="https://www.linkedin.com/in/ujjwalgupta20" target="_blank" rel="noopener noreferrer">LinkedIn — linkedin.com/in/ujjwalgupta20</a></li>
+          </ul>
+          <p class="contact-location">Based in Chandigarh, Punjab, India</p>
+        </div>
+
+        <form id="contact-form" action="https://formspree.io/f/xwpbydqp" method="POST" class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" required autocomplete="name" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required autocomplete="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea name="message" id="message" rows="5" required placeholder="What would you like to talk about?"></textarea>
+          </div>
+          <button type="submit" class="btn primary-btn">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Ujjwal Gupta. Built with plain HTML, CSS and JavaScript.</p>
+      <p><a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+
+  <a href="#top" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 5l7 7-1.4 1.4L13 8.8V19h-2V8.8l-4.6 4.6L5 12z" fill="currentColor"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
